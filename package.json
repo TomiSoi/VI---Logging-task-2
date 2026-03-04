@@ -1,0 +1,22 @@
+{
+  "dependencies": {
+    "express": "^5.2.1",
+    "winston": "^3.19.0"
+  },
+  "devDependencies": {
+    "mocha": "^11.7.5"
+  },
+  "name": "tally-counter-task-2",
+  "version": "1.0.0",
+  "description": "This project implements a simple REST API using Node.js and Express. The API contains a counter that is stored in memory and can be increased, read, or reset through HTTP endpoints. The application also uses the Winston logging library.",
+  "main": "index.js",
+  "directories": {
+    "test": "test"
+  },
+  "scripts": {
+    "test": "mocha"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
